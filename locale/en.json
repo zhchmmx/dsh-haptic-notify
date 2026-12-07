@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MX Master 4 task-completion haptics",
+    "description": "Vibrates a Logitech MX Master 4 when a DeepSeek Harness turn completes, via the HapticWeb Logi Options+ plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

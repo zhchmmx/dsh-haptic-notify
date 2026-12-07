@@ -1,0 +1,9 @@
+- insert:
+    - id: haptic-notify
+      name: '@local/dsh-haptic-notify'
+      config:
+        endpoint: 'https://local.jmw.nz:41443'
+        waveform: completed
+        cooldownMs: 1500
+        onlyCompleted: true
+        includeSubagents: false

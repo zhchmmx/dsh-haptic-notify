@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MX Master 4 任务完成震动",
+    "description": "DeepSeek Harness 一轮任务完成时，通过 HapticWeb（Logi Options+ 插件）让罗技 MX Master 4 震动一下。",
+    "detail": "docs/DETAIL.md"
+  }
+}
